@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esquiva 3D - Modular</title>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <audio id="menu-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=arcade-music-loop.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="ui-container">
+        
+        <div id="main-menu" class="screen" style="display: block;">
+            <h1>Esquiva 3D</h1>
+            <p>Selecciona la dificultad:</p>
+            <div class="btn-group">
+                <button class="btn-easy" onclick="startGame('easy')">Fácil</button>
+                <button class="btn-medium" onclick="startGame('medium')">Medio</button>
+                <button class="btn-hard" onclick="startGame('hard')">Difícil</button>
+            </div>
+        </div>
+
+        <div id="hud">Puntuación: 0</div>
+
+        <div id="game-over" class="screen">
+            <h2>¡TE CHOCASTE!</h2>
+            <p id="final-score">Puntuación Final: 0</p>
+            <div class="btn-group">
+                <button class="btn-restart" onclick="restartGame()">Reiniciar</button>
+                <button class="btn-menu" onclick="returnToMenu()">Menú Principal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
